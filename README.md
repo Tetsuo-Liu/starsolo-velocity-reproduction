@@ -17,21 +17,12 @@ The files contain 12,905 cells and 32,285 Gene Expression features. Their main m
 
 ## Setup
 
-Linux, [uv](https://docs.astral.sh/uv/), and sufficient storage are required. 28 CPU cores and about 80 GB RAM are recommended; smaller systems can be used with reduced parallelism.
-
 ```bash
 git clone https://github.com/Tetsuo-Liu/starsolo-velocity-reproduction.git
 cd starsolo-velocity-reproduction
 uv sync --frozen
-```
-
-Input files are held in a restricted Rutgers Globus collection. Repository access does not grant data access. Before downloading, obtain permission for collection `c1392f66-a88d-41f1-9d81-14a666cee63d`, run Globus Connect Personal on the compute host, and authenticate the CLI:
-
-```bash
 uv run globus login
 ```
-
-Clone this repository below your home directory. The workflow detects the local Globus Connect Personal collection and transfers files into the ignored `data/` directory with checksum verification.
 
 ## Reproduce the CpG24h diagnosis
 
