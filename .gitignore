@@ -1,0 +1,9 @@
+.venv/
+data/
+work/
+logs/
+results/
+__pycache__/
+*.py[cod]
+.snakemake/
+.DS_Store

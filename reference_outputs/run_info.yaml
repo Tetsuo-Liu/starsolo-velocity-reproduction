@@ -1,0 +1,26 @@
+status: completed
+method: STARsolo
+star_version: 2.7.11b
+cellranger_version: 9.0.1
+reference: refdata-gex-mm10-2020-A
+soloStrand: Reverse
+soloFeatures:
+- Gene
+- Velocyto
+sample_order:
+- NaiveOTII
+- CpG2h
+- CpG6h
+- CpG24h
+- Papain2h
+- Papain6h
+- Papain24h
+cells: 12905
+genes: 32285
+outputs:
+  h5ad:
+    name: cellranger_filtered_velocity.h5ad
+    sha256: b5dcdab5f7284bfa21365ddc1c3f30a8824e745a2ed202c50570eba7ec710f91
+  loom:
+    name: cellranger_filtered_velocity.loom
+    sha256: ad0428d0a87bf052fbf9de5a4019b0b2d5324de32c3e1e80b6a7239f5431957c

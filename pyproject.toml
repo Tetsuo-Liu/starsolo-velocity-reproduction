@@ -1,0 +1,21 @@
+[project]
+name = "starsolo-velocity-reproduction"
+version = "0.1.0"
+description = "STARsolo strand diagnostics and RNA-velocity input generation"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "anndata==0.12.10",
+    "globus-cli==3.42.0",
+    "h5py==3.16.0",
+    "loompy==3.0.8",
+    "matplotlib==3.10.8",
+    "numpy==2.4.4",
+    "pandas==2.3.3",
+    "pysam==0.23.3",
+    "pyyaml==6.0.3",
+    "scipy==1.17.1",
+    "snakemake==9.23.1",
+]
+
+[tool.uv]
+package = false

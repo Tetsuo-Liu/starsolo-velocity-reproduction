@@ -1,0 +1,47 @@
+samples:
+  NaiveOTII: 1390
+  CpG2h: 2012
+  CpG6h: 2767
+  CpG24h: 2263
+  Papain2h: 1951
+  Papain6h: 1132
+  Papain24h: 1390
+
+expected_genes: 32285
+
+globus:
+  source_collection: c1392f66-a88d-41f1-9d81-14a666cee63d
+  cellranger_root: primary_analysis/MultiRun/outs/per_sample_outs
+  legacy_loom: velocity/CpG24h/sample_alignments_69JKI.loom
+  data_root: data
+
+reference:
+  url: https://cf.10xgenomics.com/supp/cell-exp/refdata-gex-mm10-2020-A.tar.gz
+  archive_sha256: 7724aae186acc1e76911784ff05d7f5a866cb243afbadb340edb92ab328c4704
+  archive_size: 10313359840
+  root: work/reference/refdata-gex-mm10-2020-A
+  fasta_sha256: df65bb0a5451234a17db3c71ff6ca9fd53c4badb705621ff1d8e4f1510b53111
+  gtf_sha256: 3a98532da5df438d646e80cf303cbdb01a04bc2edf71e91b9aaa46a9de8952d6
+
+star:
+  version: 2.7.11b
+  url: https://github.com/alexdobin/STAR/archive/refs/tags/2.7.11b.tar.gz
+  archive_sha256: 3f65305e4112bd154c7e22b333dcdaafc681f4a895048fa30fa7ae56cac408e7
+  root: work/star/STAR-2.7.11b
+
+index:
+  root: work/index
+  genome_sasparse_d: 3
+
+starsolo:
+  cellranger_version: 9.0.1
+  sample_threads: 14
+  sample_mem_mb: 40000
+
+diagnosis:
+  sample: CpG24h
+  legacy_loom: data/legacy/CpG24h/sample_alignments_69JKI.loom
+
+outputs:
+  work_root: work/starsolo
+  final_root: results/final
