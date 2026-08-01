@@ -17,7 +17,7 @@ The files contain 12,905 cells and 32,285 Gene Expression features. Their main m
 
 ## Setup
 
-Requirements are Linux, [uv](https://docs.astral.sh/uv/), 28 CPU cores, about 80 GB RAM, and sufficient storage for the Cell Ranger BAMs and reference.
+Linux, [uv](https://docs.astral.sh/uv/), and sufficient storage are required. 28 CPU cores and about 80 GB RAM are recommended; smaller systems can be used with reduced parallelism.
 
 ```bash
 git clone https://github.com/Tetsuo-Liu/starsolo-velocity-reproduction.git
